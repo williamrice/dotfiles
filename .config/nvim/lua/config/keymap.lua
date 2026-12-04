@@ -54,6 +54,7 @@ local function toggle_terminal()
 		vim.cmd.terminal()
 		terminal_buf = vim.api.nvim_get_current_buf()
 		vim.bo[terminal_buf].bufhidden = "hide"
+		map("t", "jk", [[<C-\><C-n>]], { buffer = terminal_buf, desc = "Exit terminal input" })
 	end
 	vim.cmd.startinsert()
 end
