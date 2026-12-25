@@ -31,6 +31,7 @@ alias nvc='nvim ~/.config/nvim'
 alias python='python3'
 alias pip='pip3'
 alias flushdns='sudo killall -HUP mDNSResponder'
+alias ricehome='open -a "Windows App" ~/Desktop/ricehome.rdp'
 
 if (( $+commands[brew] )); then
   antidote_init="$(brew --prefix)/opt/antidote/share/antidote/antidote.zsh"
